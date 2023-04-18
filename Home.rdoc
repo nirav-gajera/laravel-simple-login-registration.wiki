@@ -1,0 +1,8 @@
+Welcome to the laravel-simple-login-registration wiki!
+
+step-1 update your composer
+       -composer up
+step-2 create and Migrate database
+      - php artisan migrate
+step-3 run application
+      - php artisan serve
